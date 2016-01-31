@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes" ?>
+<addon
+    id="script.service.cleaner"
+    name="Cache Cleaner"
+    version="0.0.4"
+    provider-name="Worked"
+>
+    <requires>
+        <import addon="xbmc.json" version="6.0.0" />
+        <import addon="xbmc.python" version="2.14.0" />
+        <import addon="script.module.simplejson" version="2.0.10" />
+    </requires>
+    <extension point="xbmc.service" library="service.py" start="login" />
+    <extension point="xbmc.addon.metadata">
+        <summary lang="en">Cache Cleaner for Kodi.</summary>
+        <summary lang="es">Cache Cleaner para Kodi.</summary>
+        <description
+            lang="en"
+        >Cache Cleaner for Kodi. Addons, plugins and default cache paths.</description>
+        <description
+            lang="es"
+        >Cache Cleaner para Kodi. Addons, plugins y rutas cache por defecto.</description>
+        <disclaimer
+            lang="en"
+        >For information visit the wiki page or XBMC forum.</disclaimer>
+        <disclaimer
+            lang="es"
+        >Para más información, visite el wiki o los foros de XBMC.</disclaimer>
+        <platform>all</platform>
+        <license>GPL-3.0</license>
+        <forum />
+        <website
+        >https://github.com/jreydep/python.XBMC-Kodi/kodi-18-leia</website>
+        <source
+        >https://github.com/jreydep/python.XBMC-Kodi/kodi-18-leia</source>
+        <email>operador@gmail.com</email>
+    </extension>
+</addon>
