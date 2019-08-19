@@ -1,0 +1,9 @@
+Posibles radios
+
+-- http://www.programacion-radio.com/RNE_Radio_Nacional.html
+-- http://www.kane3.es/radio/parrilla_radio.php
+-- http://escucharadio.es/maximafm
+-- http://www.emisora.org.es/
+-- http://es.radioonline.fm/
+-- http://www.programacion-radio.com/
+-- http://www.espana.fm/common/radio/zenders/espana2.js

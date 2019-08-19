@@ -1,0 +1,746 @@
+{
+    "#0" : {
+        "legend" : "El canal para todos", "owner" : "Telefónica", "group" : "Cable",
+        "onid" : "0f343fde029311e7b6bd2c768ad8bf46", "epg" : { "id" : 884, "fallback" : "mv3" },
+        "stream" : {
+            "sd" : { "lcn" : 0, "logo" : "", "address" : "" },
+            "hd" : { "lcn" : 0, "logo" : "", "address" : "" }
+        }
+    },
+    "13tv" : {
+        "legend" : "Un aire nuevo", "owner" : "Conferencia Episcopal", "group" : "Generales",
+        "onid" : "9724914ff79611e6bd2f2c768ad8bf46", "epg" : { "id" : 689, "fallback" : "13tv" },
+        "stream" : {
+            "sd" : { "lcn" : 0, "logo" : "", "address" : "" },
+            "hd" : { "lcn" : 0, "logo" : "", "address" : "" }
+        }
+    },
+    "24h" : {
+        "legend" : "Conectados al mundo", "owner" : "RTVE", "group" : "Generales",
+        "onid" : "96c5f68ff79611e69c552c768ad8bf46", "epg" : { "id" : 8, "fallback" : "24h" },
+        "stream" : {
+            "sd" : { "lcn" : 0, "logo" : "", "address" : "http://iphonelive.rtve.es/24H_LV3_IPH/bitrate_2.m3u8" },
+            "hd" : { "lcn" : 0, "logo" : "", "address" : "" }
+        }
+    },
+    "3/24" : {
+        "legend" : "Tot el que vols saber, quan ho vols saber", "owner" : "CCMA", "group" : "Regionales",
+        "onid" : "96c3376ef79611e6a6ec2c768ad8bf46", "epg" : { "id" : 449, "fallback" : "3_24" },
+        "stream" : {
+            "sd" : { "lcn" : 0, "logo" : "", "address" : "" },
+            "hd" : { "lcn" : 0, "logo" : "", "address" : "" }
+        }
+    },
+    "7 Región de Murcia" : {
+        "legend" : "Murcia como nunca la has visto", "owner" : "RTRM", "group" : "Regionales",
+        "onid" : "970a2b80f79611e6a0c42c768ad8bf46", "epg" : { "id" : 551, "fallback" : "" },
+        "stream" : {
+            "sd" : { "lcn" : 0, "logo" : "", "address" : "" },
+            "hd" : { "lcn" : 0, "logo" : "", "address" : "" }
+        }
+    },
+    "A7" : {
+        "legend" : "", "owner" : "RTPA", "group" : "Regionales",
+        "onid" : "96f4598ff79611e68ef22c768ad8bf46", "epg" : { "id" : 521, "fallback" : "" },
+        "stream" : {
+            "sd" : { "lcn" : 0, "logo" : "", "address" : "" },
+            "hd" : { "lcn" : 0, "logo" : "", "address" : "" }
+        }
+    },
+    "A8" : {
+        "legend" : "", "owner" : "RTPA", "group" : "Regionales",
+        "onid" : "96f9fee1f79611e6941a2c768ad8bf46", "epg" : { "id" : false, "fallback" : "" },
+        "stream" : {
+            "sd" : { "lcn" : 0, "logo" : "", "address" : "" },
+            "hd" : { "lcn" : 0, "logo" : "", "address" : "" }
+        }
+    },
+    "A9" : {
+        "legend" : "", "owner" : "RTPA", "group" : "Regionales",
+        "onid" : "971c05cff79611e68b362c768ad8bf46", "epg" : { "id" : false, "fallback" : "" },
+        "stream" : {
+            "sd" : { "lcn" : 0, "logo" : "", "address" : "" },
+            "hd" : { "lcn" : 0, "logo" : "", "address" : "" }
+        }
+    },
+    "A&E" : {
+        "legend" : "Be Original", "owner" : "AMC Networks International Iberia", "group" : "Cable",
+        "onid" : "0f29b88f029311e79afc2c768ad8bf46", "epg" : { "id" : false, "fallback" : "" },
+        "stream" : {
+            "sd" : { "lcn" : 0, "logo" : "", "address" : "" },
+            "hd" : { "lcn" : 0, "logo" : "", "address" : "" }
+        }
+    },
+    "Al Jazeera" : {
+        "legend" : "Setting the news agenda", "owner" : "Al Jazeera Media Network", "group" : "Cable",
+        "onid" : "0f3fffb0029311e7955e2c768ad8bf46", "epg" : { "id" : false, "fallback" : "" },
+        "stream" : {
+            "sd" : { "lcn" : 0, "logo" : "", "address" : "" },
+            "hd" : { "lcn" : 0, "logo" : "", "address" : "" }
+        }
+    },
+    "AMC" : {
+        "legend" : "Algo más", "owner" : "AMC Networks International Iberia", "group" : "Cable",
+        "onid" : "0f374d1e029311e7a4c42c768ad8bf46", "epg" : { "id" : 481, "fallback" : "amc" },
+        "stream" : {
+            "sd" : { "lcn" : 0, "logo" : "", "address" : "" },
+            "hd" : { "lcn" : 0, "logo" : "", "address" : "" }
+        }
+    },
+    "Andalucía TV" : {
+        "legend" : "100% Andalucía", "owner" : "RTVA", "group" : "Regionales",
+        "onid" : "96bb6f40f79611e680a92c768ad8bf46", "epg" : { "id" : 831, "fallback" : "" },
+        "stream" : {
+            "sd" : { "lcn" : 0, "logo" : "", "address" : "" },
+            "hd" : { "lcn" : 0, "logo" : "", "address" : "" }
+        }
+    },
+    "Antena 3" : {
+        "legend" : "Líderes Gracias a tí", "owner" : "Atresmedia Corporación", "group" : "Generales",
+        "onid" : "97028a61f79611e6a93c2c768ad8bf46", "epg" : { "id" : 2, "fallback" : "a3" },
+        "stream" : {
+            "sd" : { "lcn" : 3, "logo" : "", "address" : "" },
+            "hd" : { "lcn" : 0, "logo" : "", "address" : "http://a3live-lh.akamaihd.net/i/antena3_1@35248/master.m3u8" }
+        }
+    },
+    "Aragón 2" : {
+        "legend" : "", "owner" : "CARTV", "group" : "Regionales",
+        "onid" : "96e0354ff79611e6a9012c768ad8bf46", "epg" : { "id" : false, "fallback" : "" },
+        "stream" : {
+            "sd" : { "lcn" : 0, "logo" : "", "address" : "" },
+            "hd" : { "lcn" : 0, "logo" : "", "address" : "" }
+        }
+    },
+    "Aragón TV" : {
+        "legend" : "La Nuestra", "owner" : "CARTV", "group" : "Regionales",
+        "onid" : "96da1acff79611e68b392c768ad8bf46", "epg" : { "id" : 522, "fallback" : "aragon" },
+        "stream" : {
+            "sd" : { "lcn" : 0, "logo" : "", "address" : "rtmp://aragontvlivefs.fplive.net/aragontvlive-live/stream_normal_abt" },
+            "hd" : { "lcn" : 0, "logo" : "", "address" : "" }
+        }
+    },
+    "Arte" : {
+        "legend" : "Arte, la tele que nos convierte", "owner" : "Groupe Arte", "group" : "Cable",
+        "onid" : "0f310b8f029311e785b62c768ad8bf46", "epg" : { "id" : false, "fallback" : "" },
+        "stream" : {
+            "sd" : { "lcn" : 0, "logo" : "", "address" : "" },
+            "hd" : { "lcn" : 0, "logo" : "", "address" : "" }
+        }
+    },
+    "atreseries" : {
+        "legend" : "Nos tomamos muy en serio el mundo de las series", "owner" : "Atresmedia Corporación", "group" : "Generales",
+        "onid" : "970d5fcff79611e684952c768ad8bf46", "epg" : { "id" : 883, "fallback" : "atress" },
+        "stream" : {
+            "sd" : { "lcn" : 0, "logo" : "", "address" : "http://a3live-lh.akamaihd.net/i/a3shds/geoa3series_1@122775/index_1_av-b.m3u8?sd=10&rebase=o" },
+            "hd" : { "lcn" : 0, "logo" : "", "address" : "http://a3live-lh.akamaihd.net/i/a3shds/geoa3series_1@122775/master.m3u8" }
+        }
+    },
+    "AXN" : {
+        "legend" : "El canal donde vive la emoción", "owner" : "Sony Pictures", "group" : "Cable",
+        "onid" : "0f226591029311e7aa762c768ad8bf46", "epg" : { "id" : 63, "fallback" : "axn" },
+        "stream" : {
+            "sd" : { "lcn" : 0, "logo" : "", "address" : "" },
+            "hd" : { "lcn" : 0, "logo" : "", "address" : "" }
+        }
+    },
+    "AXN White" : {
+        "legend" : "", "owner" : "Sony Pictures", "group" : "Cable",
+        "onid" : "0f329230029311e792ae2c768ad8bf46", "epg" : { "id" : false, "fallback" : "" },
+        "stream" : {
+            "sd" : { "lcn" : 0, "logo" : "", "address" : "" },
+            "hd" : { "lcn" : 0, "logo" : "", "address" : "" }
+        }
+    },
+    "Barça TV" : {
+        "legend" : "El Barça vive en Barça TV", "owner" : "F.C. Barcelona", "group" : "Cable",
+        "onid" : "0f1b399e029311e7b75d2c768ad8bf46", "epg" : { "id" : 155, "fallback" : "barna" },
+        "stream" : {
+            "sd" : { "lcn" : 0, "logo" : "", "address" : "" },
+            "hd" : { "lcn" : 0, "logo" : "", "address" : "" }
+        }
+    },
+    "Be Mad TV" : {
+        "legend" : "Make a difference", "owner" : "Mediaset España Comunicación", "group" : "Generales",
+        "onid" : "96d70d8ff79611e6a56a2c768ad8bf46", "epg" : { "id" : 890, "fallback" : "" },
+        "stream" : {
+            "sd" : { "lcn" : 0, "logo" : "", "address" : "" },
+            "hd" : { "lcn" : 0, "logo" : "", "address" : "" }
+        }
+    },
+    "beIN LaLiga" : {
+        "legend" : "Cambia el juego", "owner" : "Al Jazeera Media Network", "group" : "Cable",
+        "onid" : "0f3aa880029311e78b832c768ad8bf46", "epg" : { "id" : false, "fallback" : "" },
+        "stream" : {
+            "sd" : { "lcn" : 0, "logo" : "", "address" : "" },
+            "hd" : { "lcn" : 0, "logo" : "", "address" : "" }
+        }
+    },
+    "beIN Sports" : {
+        "legend" : "El canal internacional del deporte", "owner" : "Al Jazeera Media Network", "group" : "Cable",
+        "onid" : "0f47eeee029311e7b1972c768ad8bf46", "epg" : { "id" : 840, "fallback" : "chuefa" },
+        "stream" : {
+            "sd" : { "lcn" : 0, "logo" : "", "address" : "" },
+            "hd" : { "lcn" : 0, "logo" : "", "address" : "" }
+        }
+    },
+    "Boing" : {
+        "legend" : "Juntos es mejor", "owner" : "Mediaset España Comunicación", "group" : "Generales",
+        "onid" : "96e8e7e1f79611e6a6442c768ad8bf46", "epg" : { "id" : 665, "fallback" : "boing" },
+        "stream" : {
+            "sd" : { "lcn" : 0, "logo" : "", "address" : "" },
+            "hd" : { "lcn" : 0, "logo" : "", "address" : "" }
+        }
+    },
+    "Calle 13" : {
+        "legend" : "Somos el crimen", "owner" : "Universal Studios Networks España", "group" : "Cable",
+        "onid" : "0f4f6900029311e786212c768ad8bf46", "epg" : { "id" : 64, "fallback" : "cl13" },
+        "stream" : {
+            "sd" : { "lcn" : 0, "logo" : "", "address" : "" },
+            "hd" : { "lcn" : 0, "logo" : "", "address" : "" }
+        }
+    },
+    "Canal Extremadura" : {
+        "legend" : "Para ti", "owner" : "CEXMA", "group" : "Regionales",
+        "onid" : "96e3428ff79611e6bb472c768ad8bf46", "epg" : { "id" : 582, "fallback" : "" },
+        "stream" : {
+            "sd" : { "lcn" : 0, "logo" : "", "address" : "http://corporacionextremena-live.hls.adaptive.level3.net/hls-live/corporacionextremena-channel02/_definst_/live.m3u8" },
+            "hd" : { "lcn" : 0, "logo" : "", "address" : "" }
+        }
+    },
+    "Canal Cocina" : {
+        "legend" : "Algo más", "owner" : "AMC Networks International Iberia", "group" : "Cable",
+        "onid" : "0f20def0029311e7b8952c768ad8bf46", "epg" : { "id" : 183, "fallback" : "cacoc" },
+        "stream" : {
+            "sd" : { "lcn" : 0, "logo" : "", "address" : "" },
+            "hd" : { "lcn" : 0, "logo" : "", "address" : "" }
+        }
+    },
+    "Canal Sur" : {
+        "legend" : "Lo mejor de ti", "owner" : "RTVA", "group" : "Regionales",
+        "onid" : "9741dd4ff79611e6b1352c768ad8bf46", "epg" : { "id" : 30, "fallback" : "antv" },
+        "stream" : {
+            "sd" : { "lcn" : 0, "logo" : "", "address" : "http://iphone-andaluciatelevision.rtva.stream.flumotion.com/rtva/andaluciatelevision-iphone-multi/main.m3u8" },
+            "hd" : { "lcn" : 0, "logo" : "", "address" : "" }
+        }
+    },
+    "Canal Sur 2" : {
+        "legend" : "Tu otra televisión", "owner" : "RTVA", "group" : "Regionales",
+        "onid" : "96ebce0ff79611e688242c768ad8bf46", "epg" : { "id" : 31, "fallback" : "" },
+        "stream" : {
+            "sd" : { "lcn" : 0, "logo" : "", "address" : "" },
+            "hd" : { "lcn" : 0, "logo" : "", "address" : "" }
+        }
+    },
+    "Canal Sur Andalucía" : {
+        "legend" : "Tu otra televisión", "owner" : "RTVA", "group" : "Regionales",
+        "onid" : "96d11a1ef79611e6a1a22c768ad8bf46", "epg" : { "id" : false, "fallback" : "" },
+        "stream" : {
+            "sd" : { "lcn" : 0, "logo" : "", "address" : "" },
+            "hd" : { "lcn" : 0, "logo" : "", "address" : "" }
+        }
+    },
+    "Castilla-La Mancha Televisión" : {
+        "legend" : "Para que Castilla-La Mancha cuente. Queremos contar contigo", "owner" : "RTVCM", "group" : "Regionales",
+        "onid" : "96b5c9f0f79611e6a11e2c768ad8bf46", "epg" : { "id" : 296, "fallback" : "" },
+        "stream" : {
+            "sd" : { "lcn" : 0, "logo" : "", "address" : "http://195.55.74.210/rtvcm/live.flv" },
+            "hd" : { "lcn" : 0, "logo" : "", "address" : "" }
+        }
+    },
+    "Clan" : {
+        "legend" : "¡Diviertete!", "owner" : "RTVE", "group" : "Generales",
+        "onid" : "9705708ff79611e6867a2c768ad8bf46", "epg" : { "id" : 505, "fallback" : "clantv" },
+        "stream" : {
+            "sd" : { "lcn" : 0, "logo" : "", "address" : "http://media0.rtve.es/resources/TE_GLESP/mp4/5/1/1303316681415.mp4?aksessionid=1303766307140_392613" },
+            "hd" : { "lcn" : 0, "logo" : "", "address" : "" }
+        }
+    },
+    "Comedy Central" : {
+        "legend" : "Todos tenemos un punto C", "owner" : "MTV Networks Europe", "group" : "Cable",
+        "onid" : "0f5e842e029311e7a5262c768ad8bf46", "epg" : { "id" : 493, "fallback" : "pcm" },
+        "stream" : {
+            "sd" : { "lcn" : 0, "logo" : "", "address" : "" },
+            "hd" : { "lcn" : 0, "logo" : "", "address" : "" }
+        }
+    },
+    "COSMO" : {
+        "legend" : "Inevitablemente Cosmo", "owner" : "Hearst Entertainment & Syndication", "group" : "Cable",
+        "onid" : "0f42e5de029311e78fc42c768ad8bf46", "epg" : { "id" : 186, "fallback" : "cosmo" },
+        "stream" : {
+            "sd" : { "lcn" : 0, "logo" : "", "address" : "" },
+            "hd" : { "lcn" : 0, "logo" : "", "address" : "" }
+        }
+    },
+    "Cuatro" : {
+        "legend" : "Yo soy Cuatro", "owner" : "Mediaset España Comunicación", "group" : "Generales",
+        "onid" : "96cb74cff79611e69b0c2c768ad8bf46", "epg" : { "id" : 496, "fallback" : "c4" },
+        "stream" : {
+            "sd" : { "lcn" : 4, "logo" : "", "address" : "http://mediasethls-lh.akamaihd.net/i/mitele/cuatro_ng@393134/index_700_av-p.m3u8" },
+            "hd" : { "lcn" : 0, "logo" : "", "address" : "" }
+        }
+    },
+    "CyLTV" : {
+        "legend" : "Somos parte de ti", "owner" : "RTVCYL", "group" : "Regionales",
+        "onid" : "971eec00f79611e6adf02c768ad8bf46", "epg" : { "id" : 324, "fallback" : "" },
+        "stream" : {
+            "sd" : { "lcn" : 0, "logo" : "", "address" : "" },
+            "hd" : { "lcn" : 0, "logo" : "", "address" : "" }
+        }
+    },
+    "decasa" : {
+        "legend" : "Un estilo de vida", "owner" : "AMC Networks International Iberia", "group" : "Cable",
+        "onid" : "0f23c51e029311e79e752c768ad8bf46", "epg" : { "id" : 572, "fallback" : "decasa" },
+        "stream" : {
+            "sd" : { "lcn" : 0, "logo" : "", "address" : "" },
+            "hd" : { "lcn" : 0, "logo" : "", "address" : "" }
+        }
+    },
+    "Discovery" : {
+        "legend" : "El mundo es nuestro taller", "owner" : "Discovery Communications", "group" : "Cable",
+        "onid" : "0f35c680029311e795c32c768ad8bf46", "epg" : { "id" : 146, "fallback" : "dcr" },
+        "stream" : {
+            "sd" : { "lcn" : 0, "logo" : "", "address" : "" },
+            "hd" : { "lcn" : 0, "logo" : "", "address" : "" }
+        }
+    },
+    "Disney Channel" : {
+        "legend" : "¡Para que veas!", "owner" : "The Walt Disney Company", "group" : "Generales",
+        "onid" : "973421aef79611e684d12c768ad8bf46", "epg" : { "id" : 175, "fallback" : "dch" },
+        "stream" : {
+            "sd" : { "lcn" : 0, "logo" : "", "address" : "" },
+            "hd" : { "lcn" : 0, "logo" : "", "address" : "" }
+        }
+    },
+    "Divinity" : {
+        "legend" : "Is a must!", "owner" : "Mediaset España Comunicación", "group" : "Generales",
+        "onid" : "96af885ef79611e6b3862c768ad8bf46", "epg" : { "id" : 697, "fallback" : "divini" },
+        "stream" : {
+            "sd" : { "lcn" : 0, "logo" : "", "address" : "http://mediasethls-lh.akamaihd.net/i/mitele/divinity_g@393139/index_500_av-p.m3u8" },
+            "hd" : { "lcn" : 0, "logo" : "", "address" : "" }
+        }
+    },
+    "DKiss" : {
+        "legend" : "Tú decides", "owner" : "Kiss Media | Discovery Communications", "group" : "Generales",
+        "onid" : "9739c700f79611e6be3a2c768ad8bf46", "epg" : { "id" : false, "fallback" : "sexta" },
+        "stream" : {
+            "sd" : { "lcn" : 0, "logo" : "", "address" : "" },
+            "hd" : { "lcn" : 0, "logo" : "", "address" : "" }
+        }
+    },
+    "DMAX" : {
+        "legend" : "MAX cerca, MAX grande", "owner" : "Discovery Communications", "group" : "Generales",
+        "onid" : "97277780f79611e6bdc22c768ad8bf46", "epg" : { "id" : 475, "fallback" : "dcrmax" },
+        "stream" : {
+            "sd" : { "lcn" : 0, "logo" : "", "address" : "" },
+            "hd" : { "lcn" : 0, "logo" : "", "address" : "" }
+        }
+    },
+    "El 33" : {
+        "legend" : "", "owner" : "CCMA", "group" : "Regionales",
+        "onid" : "9716878ff79611e6a15a2c768ad8bf46", "epg" : { "id" : 541, "fallback" : "" },
+        "stream" : {
+            "sd" : { "lcn" : 0, "logo" : "", "address" : "" },
+            "hd" : { "lcn" : 0, "logo" : "", "address" : "" }
+        }
+    },
+    "Energy" : {
+        "legend" : "El canal de las series de verdad", "owner" : "Mediaset España Comunicación", "group" : "Generales",
+        "onid" : "973c5f0ff79611e6959c2c768ad8bf46", "epg" : { "id" : 709, "fallback" : "energy" },
+        "stream" : {
+            "sd" : { "lcn" : 0, "logo" : "", "address" : "" },
+            "hd" : { "lcn" : 0, "logo" : "", "address" : "" }
+        }
+    },
+    "Esport3" : {
+        "legend" : "La força de les teves emocions", "owner" : "CCMA", "group" : "Regionales",
+        "onid" : "96dd280ff79611e6a44d2c768ad8bf46", "epg" : { "id" : 672, "fallback" : "esp3" },
+        "stream" : {
+            "sd" : { "lcn" : 0, "logo" : "", "address" : "" },
+            "hd" : { "lcn" : 0, "logo" : "", "address" : "" }
+        }
+    },
+    "ETB 1" : {
+        "legend" : "Txunditzen adituak gara", "owner" : "EITB", "group" : "Regionales",
+        "onid" : "974f98f0f79611e6b3372c768ad8bf46", "epg" : { "id" : 33, "fallback" : "" },
+        "stream" : {
+            "sd" : { "lcn" : 0, "logo" : "", "address" : "" },
+            "hd" : { "lcn" : 0, "logo" : "", "address" : "" }
+        }
+    },
+    "ETB 2" : {
+        "legend" : "Etxean zaude", "owner" : "EITB", "group" : "Regionales",
+        "onid" : "9749cc91f79611e694122c768ad8bf46", "epg" : { "id" : 34, "fallback" : "" },
+        "stream" : {
+            "sd" : { "lcn" : 0, "logo" : "", "address" : "" },
+            "hd" : { "lcn" : 0, "logo" : "", "address" : "" }
+        }
+    },
+    "ETB 3" : {
+        "legend" : "Top3ra!", "owner" : "EITB", "group" : "Regionales",
+        "onid" : "974cb2c0f79611e69c1f2c768ad8bf46", "epg" : { "id" : 795, "fallback" : "" },
+        "stream" : {
+            "sd" : { "lcn" : 0, "logo" : "", "address" : "" },
+            "hd" : { "lcn" : 0, "logo" : "", "address" : "" }
+        }
+    },
+    "ETB 4" : {
+        "legend" : "Kirola, eitb4n", "owner" : "EITB", "group" : "Regionales",
+        "onid" : "973f1e2ef79611e6a3b42c768ad8bf46", "epg" : { "id" : 781, "fallback" : "" },
+        "stream" : {
+            "sd" : { "lcn" : 0, "logo" : "", "address" : "" },
+            "hd" : { "lcn" : 0, "logo" : "", "address" : "" }
+        }
+    },
+    "Eurosport 1" : {
+        "legend" : "Eurosport 1", "owner" : "Groupe TF1", "group" : "Cable",
+        "onid" : "", "epg" : { "id" : 154, "fallback" : "esp" },
+        "stream" : {
+            "sd" : { "lcn" : 0, "logo" : "", "address" : "" },
+            "hd" : { "lcn" : 0, "logo" : "", "address" : "" }
+        }
+    },
+    "FDF" : {
+        "legend" : "A mí que me pongan verde", "owner" : "Mediaset España Comunicación", "group" : "Generales",
+        "onid" : "96b8b01ef79611e6a1e02c768ad8bf46", "epg" : { "id" : 506, "fallback" : "fdfic" },
+        "stream" : {
+            "sd" : { "lcn" : 0, "logo" : "", "address" : "http://a3live-lh.akamaihd.net/i/a3shds/geoa3series_1@122775/index_1_av-b.m3u8?sd=10&rebase=o" },
+            "hd" : { "lcn" : 0, "logo" : "", "address" : "http://a3live-lh.akamaihd.net/i/a3shds/geoa3series_1@122775/master.m3u8" }
+        }
+    },
+    "FOX" : {
+        "legend" : "Primero en FOX", "owner" : "Fox International Channels Iberia", "group" : "Cable",
+        "onid" : "0f418651029311e785cb2c768ad8bf46", "epg" : { "id" : 202, "fallback" : "foxge" },
+        "stream" : {
+            "sd" : { "lcn" : 0, "logo" : "", "address" : "" },
+            "hd" : { "lcn" : 0, "logo" : "", "address" : "" }
+        }
+    },
+    "FOX Life" : {
+        "legend" : "No necesitas un porqué", "owner" : "Fox International Channels Iberia", "group" : "Cable",
+        "onid" : "0f575840029311e795e02c768ad8bf46", "epg" : { "id" : 660, "fallback" : "foxcr" },
+        "stream" : {
+            "sd" : { "lcn" : 0, "logo" : "", "address" : "" },
+            "hd" : { "lcn" : 0, "logo" : "", "address" : "" }
+        }
+    },
+    "Gol" : {
+        "legend" : "", "owner" : "Mediapro", "group" : "Generales",
+        "onid" : "96aa0a1ef79611e684192c768ad8bf46", "epg" : { "id" : false, "fallback" : "parch" },
+        "stream" : {
+            "sd" : { "lcn" : 0, "logo" : "", "address" : "" },
+            "hd" : { "lcn" : 0, "logo" : "", "address" : "" }
+        }
+    },
+    "Historia" : {
+        "legend" : "Tu tiempo es ahora", "owner" : "A+E Networks", "group" : "Cable",
+        "onid" : "0f2572cf029311e791ba2c768ad8bf46", "epg" : { "id" : 148, "fallback" : "" },
+        "stream" : {
+            "sd" : { "lcn" : 0, "logo" : "", "address" : "" },
+            "hd" : { "lcn" : 0, "logo" : "", "address" : "" }
+        }
+    },
+    "Hollywood" : {
+        "legend" : "Acaba de empezar una que te gusta", "owner" : "AMC Networks International Iberia", "group" : "Cable",
+        "onid" : "0f4a5fee029311e7966f2c768ad8bf46", "epg" : { "id" : 61, "fallback" : "hollyw" },
+        "stream" : {
+            "sd" : { "lcn" : 0, "logo" : "", "address" : "" },
+            "hd" : { "lcn" : 0, "logo" : "", "address" : "" }
+        }
+    },
+    "IB3" : {
+        "legend" : "Som balears, Més per tu", "owner" : "EPRTVIB", "group" : "Regionales",
+        "onid" : "97473480f79611e680622c768ad8bf46", "epg" : { "id" : 519, "fallback" : "" },
+        "stream" : {
+            "sd" : { "lcn" : 0, "logo" : "", "address" : "" },
+            "hd" : { "lcn" : 0, "logo" : "", "address" : "" }
+        }
+    },
+    "Intereconomía" : {
+        "legend" : "Más información, más directo", "owner" : "Grupo Intereconomía", "group" : "Nacionales",
+        "onid" : "", "epg" : { "id" : 516, "fallback" : "inteco" },
+        "stream" : {
+            "sd" : { "lcn" : 0, "logo" : "", "address" : "" },
+            "hd" : { "lcn" : 0, "logo" : "", "address" : "" }
+        }
+    },
+    "La 1" : {
+        "legend" : "Vive", "owner" : "RTVE", "group" : "Generales",
+        "onid" : "96f73fc0f79611e6ac6d2c768ad8bf46", "epg" : { "id" : 3, "fallback" : "tve" },
+        "stream" : {
+            "sd" : { "lcn" : 1, "logo" : "", "address" : "" },
+            "hd" : { "lcn" : 0, "logo" : "", "address" : "" }
+        }
+    },
+    "La 2" : {
+        "legend" : "Te sienta bien. Vive La 2", "owner" : "RTVE", "group" : "Generales",
+        "onid" : "96ffa430f79611e6b3f12c768ad8bf46", "epg" : { "id" : 4, "fallback" : "la2" },
+        "stream" : {
+            "sd" : { "lcn" : 2, "logo" : "", "address" : "http://iphonelive.rtve.es/LA2_LV3_IPH/bitrate_2.m3u8" },
+            "hd" : { "lcn" : 0, "logo" : "", "address" : "" }
+        }
+    },
+    "La 8" : {
+        "legend" : "Es la nuestra", "owner" : "RTVCYL", "group" : "Regionales",
+        "onid" : "96ee8d30f79611e697812c768ad8bf46", "epg" : { "id" : 643, "fallback" : "" },
+        "stream" : {
+            "sd" : { "lcn" : 0, "logo" : "", "address" : "" },
+            "hd" : { "lcn" : 0, "logo" : "", "address" : "" }
+        }
+    },
+    "laOtra" : {
+        "legend" : "Otra forma de hacer televisión", "owner" : "EPRTVM", "group" : "Regionales",
+        "onid" : "97132c30f79611e6a2252c768ad8bf46", "epg" : { "id" : 39, "fallback" : "otra" },
+        "stream" : {
+            "sd" : { "lcn" : 0, "logo" : "", "address" : "rtmp://laotralivefs.fplive.net:1935/laotralive-live/stream1" },
+            "hd" : { "lcn" : 0, "logo" : "", "address" : "" }
+        }
+    },
+    "laSexta" : {
+        "legend" : "10 años y lo que nos quedan", "owner" : "Atresmedia Corporación", "group" : "Generales",
+        "onid" : "96d4004ff79611e6a6962c768ad8bf46", "epg" : { "id" : 510, "fallback" : "sexta" },
+        "stream" : {
+            "sd" : { "lcn" : 6, "logo" : "", "address" : "http://a3live-lh.akamaihd.net/i/lasexta_1@35272/master.m3u8?sd=10&#038;rebase=on" },
+            "hd" : { "lcn" : 0, "logo" : "", "address" : "http://a3live-lh.akamaihd.net/i/lasexta_1@35272/master.m3u8" }
+        }
+    },
+    "Mega" : {
+        "legend" : "Televisión a lo grande", "owner" : "Atresmedia Corporación", "group" : "Generales",
+        "onid" : "97104600f79611e6bb352c768ad8bf46", "epg" : { "id" : 841, "fallback" : "mega" },
+        "stream" : {
+            "sd" : { "lcn" : 0, "logo" : "", "address" : "http://a3live-lh.akamaihd.net/i/mghds/geomega_1@328914/index_1_av-p.m3u8?sd=10&rebase=on" },
+            "hd" : { "lcn" : 0, "logo" : "", "address" : "http://a3live-lh.akamaihd.net/i/mghds/geomega_1@328914/master.m3u8" }
+        }
+    },
+    "Movistar Estrenos" : {
+        "legend" : "Cada noche un estreno", "owner" : "Telefónica", "group" : "Cable",
+        "onid" : "0f457df0029311e79f7f2c768ad8bf46", "epg" : { "id" : 845, "fallback" : "mv1" },
+        "stream" : {
+            "sd" : { "lcn" : 0, "logo" : "", "address" : "" },
+            "hd" : { "lcn" : 0, "logo" : "", "address" : "" }
+        }
+    },
+    "Movistar Formula 1" : {
+        "legend" : "El canal de la F1", "owner" : "Telefónica", "group" : "Cable",
+        "onid" : "0f4cd0f0029311e7971f2c768ad8bf46", "epg" : { "id" : 798, "fallback" : "mvf1" },
+        "stream" : {
+            "sd" : { "lcn" : 0, "logo" : "", "address" : "" },
+            "hd" : { "lcn" : 0, "logo" : "", "address" : "" }
+        }
+    },
+    "Movistar Fútbol" : {
+        "legend" : "La casa del fútbol", "owner" : "Telefónica", "group" : "Cable",
+        "onid" : "0f520111029311e7b0df2c768ad8bf46", "epg" : { "id" : 777, "fallback" : "cpfut" },
+        "stream" : {
+            "sd" : { "lcn" : 0, "logo" : "", "address" : "" },
+            "hd" : { "lcn" : 0, "logo" : "", "address" : "" }
+        }
+    },
+    "Movistar Liga" : {
+        "legend" : "8 partidos de liga cada semana", "owner" : "Telefónica", "group" : "Cable",
+        "onid" : "0f60a711029311e7aa342c768ad8bf46", "epg" : { "id" : 746, "fallback" : "cpliga" },
+        "stream" : {
+            "sd" : { "lcn" : 0, "logo" : "", "address" : "" },
+            "hd" : { "lcn" : 0, "logo" : "", "address" : "" }
+        }
+    },
+    "Movistar Moto GP" : {
+        "legend" : "El canal de Moto GP", "owner" : "Telefónica", "group" : "Cable",
+        "onid" : "0f2e255e029311e795ac2c768ad8bf46", "epg" : { "id" : 804, "fallback" : "mvmtgp" },
+        "stream" : {
+            "sd" : { "lcn" : 0, "logo" : "", "address" : "" },
+            "hd" : { "lcn" : 0, "logo" : "", "address" : "" }
+        }
+    },
+    "Movistar Series" : {
+        "legend" : "El lugar para los fans de las series", "owner" : "Telefónica", "group" : "Cable",
+        "onid" : "0f3e7911029311e7801b2c768ad8bf46", "epg" : { "id" : 843, "fallback" : "cpser" },
+        "stream" : {
+            "sd" : { "lcn" : 0, "logo" : "", "address" : "" },
+            "hd" : { "lcn" : 0, "logo" : "", "address" : "" }
+        }
+    },
+    "MTV" : {
+        "legend" : "Sigue la música, sigue MTV", "owner" : "MTV Networks Europe", "group" : "Cable",
+        "onid" : "0f5c1330029311e796692c768ad8bf46", "epg" : { "id" : 159, "fallback" : "mtv" },
+        "stream" : {
+            "sd" : { "lcn" : 0, "logo" : "", "address" : "" },
+            "hd" : { "lcn" : 0, "logo" : "", "address" : "" }
+        }
+    },
+    "Nat Geographic" : {
+        "legend" : "Vive curioso", "owner" : "Fox International Channels Iberia", "group" : "Cable",
+        "onid" : "0f2f84f0029311e7b4c92c768ad8bf46", "epg" : { "id" : 151, "fallback" : "natgeo" },
+        "stream" : {
+            "sd" : { "lcn" : 0, "logo" : "", "address" : "" },
+            "hd" : { "lcn" : 0, "logo" : "", "address" : "" }
+        }
+    },
+    "Nat Geographic Wild" : {
+        "legend" : "Entretenimiento salvaje", "owner" : "Fox International Channels Iberia", "group" : "Cable",
+        "onid" : "0f285900029311e78bf12c768ad8bf46", "epg" : { "id" : false, "fallback" : "natgw" },
+        "stream" : {
+            "sd" : { "lcn" : 0, "logo" : "", "address" : "" },
+            "hd" : { "lcn" : 0, "logo" : "", "address" : "" }
+        }
+    },
+    "Neox" : {
+        "legend" : "Somos el 8", "owner" : "Atresmedia Corporación", "group" : "Generales",
+        "onid" : "97449c70f79611e6818e2c768ad8bf46", "epg" : { "id" : 508, "fallback" : "neox" },
+        "stream" : {
+            "sd" : { "lcn" : 0, "logo" : "", "address" : "http://a3live-lh.akamaihd.net/i/nxhds/geoneox_1@35261/index_1_av-p.m3u8?sd=10&rebase=on" },
+            "hd" : { "lcn" : 0, "logo" : "", "address" : "http://a3live-lh.akamaihd.net/i/nxhds/geoneox_1@35261/master.m3u8" }
+        }
+    },
+    "nickelodeon" : {
+        "legend" : "Tú eres el primero", "owner" : "MTV Networks Europe", "group" : "Cable",
+        "onid" : "0f2c9ec0029311e78de42c768ad8bf46", "epg" : { "id" : 200, "fallback" : "nick" },
+        "stream" : {
+            "sd" : { "lcn" : 0, "logo" : "", "address" : "" },
+            "hd" : { "lcn" : 0, "logo" : "", "address" : "" }
+        }
+    },
+    "Non Stop People" : {
+        "legend" : "El primer canal de noticias para jovenes 24h", "owner" : "Banijay Entertainment", "group" : "Cable",
+        "onid" : "0f2c9ec0029311e78de42c768ad8bf46", "epg" : { "id" : 839, "fallback" : "nonstp" },
+        "stream" : {
+            "sd" : { "lcn" : 0, "logo" : "", "address" : "" },
+            "hd" : { "lcn" : 0, "logo" : "", "address" : "" }
+        }
+    },
+    "Nova" : {
+        "legend" : "Ponte Nova", "owner" : "Atresmedia Corporación", "group" : "Generales",
+        "onid" : "96c8b5aef79611e6af962c768ad8bf46", "epg" : { "id" : 509, "fallback" : "nova" },
+        "stream" : {
+            "sd" : { "lcn" : 0, "logo" : "", "address" : "http://a3live-lh.akamaihd.net/i/nvhds/geonova_1@379404/index_4_av-p.m3u8?sd=10&rebase=on" },
+            "hd" : { "lcn" : 0, "logo" : "", "address" : "http://a3live-lh.akamaihd.net/i/nvhds/geonova_1@379404/master.m3u8" }
+        }
+    },
+    "Odisea" : {
+        "legend" : "Cada documental, un mundo", "owner" : "AMC Networks International Iberia", "group" : "Cable",
+        "onid" : "0f26d25e029311e7bbe22c768ad8bf46", "epg" : { "id" : 135, "fallback" : "odisea" },
+        "stream" : {
+            "sd" : { "lcn" : 0, "logo" : "", "address" : "" },
+            "hd" : { "lcn" : 0, "logo" : "", "address" : "" }
+        }
+    },
+    "Paramount Channel" : {
+        "legend" : "Historias que atrapan", "owner" : "Paramount Pictures", "group" : "Generales",
+        "onid" : "972e0730f79611e6bea32c768ad8bf46", "epg" : { "id" : 716, "fallback" : "parch" },
+        "stream" : {
+            "sd" : { "lcn" : 0, "logo" : "", "address" : "" },
+            "hd" : { "lcn" : 0, "logo" : "", "address" : "" }
+        }
+    },
+    "Real Madrid TV" : {
+        "legend" : "Para personas informadas que desean estar más informadas", "owner" : "Real Madrid C. F.", "group" : "Generales",
+        "onid" : "96ce33eef79611e6acfc2c768ad8bf46", "epg" : { "id" : 158, "fallback" : "realm" },
+        "stream" : {
+            "sd" : { "lcn" : 0, "logo" : "", "address" : "http://rmtvlive-lh.akamaihd.net/i/rmtv_1@154306/master.m3u8" },
+            "hd" : { "lcn" : 0, "logo" : "", "address" : "" }
+        }
+    },
+    "Super3" : {
+        "legend" : "Festa dels súpers", "owner" : "CCMA", "group" : "Regionales",
+        "onid" : "9731b0b0f79611e6950c2c768ad8bf46", "epg" : { "id" : false, "fallback" : "" },
+        "stream" : {
+            "sd" : { "lcn" : 0, "logo" : "", "address" : "" },
+            "hd" : { "lcn" : 0, "logo" : "", "address" : "" }
+        }
+    },
+    "SyFy" : {
+        "legend" : "Imagina más", "owner" : "Universal Studios Networks España", "group" : "Cable",
+        "onid" : "0f2b3f2e029311e7918b2c768ad8bf46", "epg" : { "id" : 520, "fallback" : "sci-fy" },
+        "stream" : {
+            "sd" : { "lcn" : 0, "logo" : "", "address" : "" },
+            "hd" : { "lcn" : 0, "logo" : "", "address" : "" }
+        }
+    },
+    "TCM" : {
+        "legend" : "El cine que ya tenías que haber visto", "owner" : "Time Warner", "group" : "Cable",
+        "onid" : "0f3921e1029311e795eb2c768ad8bf46", "epg" : { "id" : 778, "fallback" : "tcm" },
+        "stream" : {
+            "sd" : { "lcn" : 0, "logo" : "", "address" : "" },
+            "hd" : { "lcn" : 0, "logo" : "", "address" : "" }
+        }
+    },
+    "Telecinco" : {
+        "legend" : "Déjate llevar por la pasión", "owner" : "Mediaset España Comunicación", "group" : "Generales",
+        "onid" : "971946b0f79611e6aac72c768ad8bf46", "epg" : { "id" : 1, "fallback" : "t5" },
+        "stream" : {
+            "sd" : { "lcn" : 5, "logo" : "", "address" : "" },
+            "hd" : { "lcn" : 0, "logo" : "", "address" : "" }
+        }
+    },
+    "Telemadrid" : {
+        "legend" : "Queremos estar contigo", "owner" : "EPRTVM", "group" : "Regionales",
+        "onid" : "96f14c4ff79611e6b6cb2c768ad8bf46", "epg" : { "id" : 38, "fallback" : "" },
+        "stream" : {
+            "sd" : { "lcn" : 0, "logo" : "", "address" : "rtmp://telemadridlivefs.fplive.net:1935/telemadridlive-live/stream1" },
+            "hd" : { "lcn" : 0, "logo" : "", "address" : "" }
+        }
+    },
+    "TEN" : {
+        "legend" : "Es auténtico. Es Ten", "owner" : "Grupo Secuoya", "group" : "Generales",
+        "onid" : "96e601b0f79611e6add72c768ad8bf46", "epg" : { "id" : 889, "fallback" : "ten" },
+        "stream" : {
+            "sd" : { "lcn" : 0, "logo" : "", "address" : "" },
+            "hd" : { "lcn" : 0, "logo" : "", "address" : "" }
+        }
+    },
+    "tdp" : {
+        "legend" : "Vive Teledeporte", "owner" : "RTVE", "group" : "Generales",
+        "onid" : "972af9f0f79611e684cb2c768ad8bf46", "epg" : { "id" : 9, "fallback" : "tdep" },
+        "stream" : {
+            "sd" : { "lcn" : 0, "logo" : "", "address" : "http://dtv_hls_live-lh.akamaihd.net/i/dtvhls02_delivery@195373/index_4128_av-p.m3u8" },
+            "hd" : { "lcn" : 0, "logo" : "", "address" : "" }
+        }
+    },
+    "TNT" : {
+        "legend" : "Si sólo pudieras ver un cana", "owner" : "Time Warner", "group" : "Cable",
+        "onid" : "0f59c940029311e7aa7f2c768ad8bf46", "epg" : { "id" : 577, "fallback" : "TNT" },
+        "stream" : {
+            "sd" : { "lcn" : 0, "logo" : "", "address" : "" },
+            "hd" : { "lcn" : 0, "logo" : "", "address" : "" }
+        }
+    },
+    "TV3" : {
+        "legend" : "Et vull veure", "owner" : "CCMA", "group" : "Regionales",
+        "onid" : "9721d230f79611e6933e2c768ad8bf46", "epg" : { "id" : 43, "fallback" : "" },
+        "stream" : {
+            "sd" : { "lcn" : 0, "logo" : "", "address" : "" },
+            "hd" : { "lcn" : 0, "logo" : "", "address" : "" }
+        }
+    },
+    "TV Canaria" : {
+        "legend" : "Acércate", "owner" : "RTVC", "group" : "Regionales",
+        "onid" : "973707def79611e69eac2c768ad8bf46", "epg" : { "id" : 41, "fallback" : "" },
+        "stream" : {
+            "sd" : { "lcn" : 0, "logo" : "", "address" : "" },
+            "hd" : { "lcn" : 0, "logo" : "", "address" : "" }
+        }
+    },
+    "tvG" : {
+        "legend" : "A Galega, mira e verás #PonAGalega", "owner" : "CRTVG", "group" : "Regionales",
+        "onid" : "96fce50ff79611e6b2df2c768ad8bf46", "epg" : { "id" : 36, "fallback" : "tvg" },
+        "stream" : {
+            "sd" : { "lcn" : 0, "logo" : "", "address" : "" },
+            "hd" : { "lcn" : 0, "logo" : "", "address" : "" }
+        }
+    },
+    "tvG 2" : {
+        "legend" : "Marca a diferencia", "owner" : "CRTVG", "group" : "Regionales",
+        "onid" : "96b2bcb0f79611e69ea12c768ad8bf46", "epg" : { "id" : 779, "fallback" : "" },
+        "stream" : {
+            "sd" : { "lcn" : 0, "logo" : "", "address" : "" },
+            "hd" : { "lcn" : 0, "logo" : "", "address" : "" }
+        }
+    },
+    "Viajar" : {
+        "legend" : "Viaja, siempre vuelves", "owner" : "Fox International Channels Iberia", "group" : "Cable",
+        "onid" : "0f54c030029311e79d7f2c768ad8bf46", "epg" : { "id" : 188, "fallback" : "vjr" },
+        "stream" : {
+            "sd" : { "lcn" : 0, "logo" : "", "address" : "" },
+            "hd" : { "lcn" : 0, "logo" : "", "address" : "" }
+        }
+    }
+}
