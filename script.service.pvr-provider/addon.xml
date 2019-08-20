@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes" ?>
+<addon
+    id="script.service.pvr-provider"
+    name="PVR Provider"
+    version="1.0.1"
+    provider-name="Worked"
+>
+    <requires>
+        <import addon="xbmc.python" version="2.14.0" />
+        <import addon="script.module.requests" version="2.9.1" />
+    </requires>
+    <extension point="xbmc.service" library="service.py" start="login" />
+    <extension point="xbmc.addon.metadata">
+        <summary
+            lang="en"
+        >Local M3U and XMLTV EPG provider for Kodi PVR IPTV Simple Client.</summary>
+        <summary
+            lang="es"
+        >Proveedor local M3U y EPG XMLTV para PVR IPTV Simple Client.</summary>
+        <description
+            lang="en"
+        >Generates M3U playlists ordered by LCN and retrieves EPG data from MediaData.tv using a multi-threaded grabber and local HTTP server.</description>
+        <description
+            lang="es"
+        >Genera listas M3U ordenadas por LCN y obtiene la guía EPG desde MediaData.tv mediante hilos concurrentes y un servidor HTTP local.</description>
+        <disclaimer
+            lang="en"
+        >Historical Python 2.7 version for Kodi 13-18 Leia.</disclaimer>
+        <disclaimer
+            lang="es"
+        >Versión histórica en Python 2.7 para Kodi 13-18 Leia.</disclaimer>
+        <platform>all</platform>
+        <license>GPL-3.0</license>
+        <website
+        >https://github.com/jreydep/python.XBMC-Kodi/kodi-18-leia</website>
+        <source
+        >https://github.com/jreydep/python.XBMC-Kodi/kodi-18-leia</source>
+        <email>operador@gmail.com</email>
+    </extension>
+</addon>
