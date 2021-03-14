@@ -1,0 +1,44 @@
+# Kodi Media Center language file
+# Addon Name: Cache Cleaner
+# Addon id: script.service.cleaner
+# Addon Provider: Worked
+msgid ""
+msgstr ""
+"Project-Id-Version: script.service.cleaner\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: en_GB\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgctxt "#32000"
+msgid "General"
+msgstr ""
+
+msgctxt "#32001"
+msgid "Automatic cleanup on startup"
+msgstr ""
+
+msgctxt "#32002"
+msgid "Clean standard cache and temporary files"
+msgstr ""
+
+msgctxt "#32003"
+msgid "Removes cached files inside Kodi cache and temp directories."
+msgstr ""
+
+msgctxt "#32004"
+msgid "Clean downloaded addon packages"
+msgstr ""
+
+msgctxt "#32005"
+msgid "Removes old ZIP packages stored in addons/packages."
+msgstr ""
+
+msgctxt "#32006"
+msgid "Clean crash logs"
+msgstr ""
+
+msgctxt "#32007"
+msgid "Removes old Kodi crash log files from the log directory."
+msgstr ""

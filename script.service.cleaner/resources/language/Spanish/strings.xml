@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?>
-
-<strings>
-    <!-- Dialog strings -->
-    <string id="30000">General</string>
-    <string id="30001">Limpiar cache estandar al inicio</string>
-    <string id="30003">Limpiar de paquetes al inicio</string>
-    <string id="30005">Limpiar logs de errores al inicio</string>
-</strings>
