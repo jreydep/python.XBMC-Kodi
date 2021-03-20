@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<settings version="1">
+    <section id="script.service.pvr-provider">
+        <category id="general" label="General">
+            <group id="server" label="Servidor HTTP local">
+                <setting
+                    id="http_port"
+                    type="integer"
+                    label="Puerto HTTP local"
+                    help="Puerto donde escucharán /channels.m3u, /stations.m3u y /guide.xml"
+                >
+                    <level>0</level>
+                    <default>8089</default>
+                    <constraints>
+                        <minimum>1024</minimum>
+                        <maximum>65535</maximum>
+                    </constraints>
+                    <control type="edit" format="integer" />
+                </setting>
+            </group>
+            <group id="epg_sources" label="Fuentes de guía EPG (XMLTV)">
+                <setting
+                    id="channels_epg_url"
+                    type="string"
+                    label="URL guía EPG de Televisión"
+                    help="Enlace .xml o .xml.gz para canales de TV (ej. Open-EPG)"
+                >
+                    <level>0</level>
+                    <default
+                    >https://www.open-epg.com/files/spain.xml.gz</default>
+                    <control type="edit" format="string" />
+                </setting>
+                <setting
+                    id="stations_epg_url"
+                    type="string"
+                    label="URL guía EPG de Radio"
+                    help="Enlace .xml o .xml.gz para emisoras de radio (ej. TDTChannels)"
+                >
+                    <level>0</level>
+                    <default>https://www.tdtchannels.com/epg/TV.xml.gz</default>
+                    <control type="edit" format="string" />
+                </setting>
+            </group>
+        </category>
+    </section>
+</settings>
