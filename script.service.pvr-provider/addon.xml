@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes" ?>
+<addon
+    id="script.service.pvr-provider"
+    name="PVR Provider"
+    version="2.0.0"
+    provider-name="Worked"
+>
+    <requires>
+        <import addon="xbmc.python" version="3.0.1" />
+        <import addon="script.module.requests" version="2.27.1" />
+    </requires>
+    <extension point="xbmc.service" library="service.py" />
+    <extension point="xbmc.addon.metadata">
+        <summary
+            lang="en_GB"
+        >Local M3U &amp; XMLTV EPG HTTP provider for Kodi PVR IPTV Simple Client.</summary>
+        <summary
+            lang="es_ES"
+        >Proveedor HTTP local de listas M3U y guía EPG XMLTV para PVR IPTV Simple Client.</summary>
+        <description
+            lang="en_GB"
+        >Generates M3U playlists ordered by LCN and XMLTV EPG guides from a structured JSON source, serving them over a lightweight local HTTP server.</description>
+        <description
+            lang="es_ES"
+        >Genera listas M3U ordenadas por LCN y guías EPG en formato XMLTV a partir de una fuente JSON estructurada, sirviéndolas mediante un servidor HTTP local ligero.</description>
+        <platform>all</platform>
+        <license>GPL-3.0-only</license>
+        <website
+        >https://github.com/jreydep/python.XBMC-Kodi/kodi-21-omega</website>
+        <source
+        >https://github.com/jreydep/python.XBMC-Kodi/kodi-21-omega</source>
+        <email>operador@gmail.com</email>
+        <assets>
+            <icon>icon.png</icon>
+        </assets>
+    </extension>
+</addon>
